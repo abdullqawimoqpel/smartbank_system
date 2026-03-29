@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "433892376733",
+    "project_id": "smartsystembank",
+    "storage_bucket": "smartsystembank.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433892376733:android:dbab9ddafd8887403c9474",
+        "android_client_info": {
+          "package_name": "com.example.smartbank_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbOfbWIEYPk3-QzP33G77t8FjNFrHqgPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
